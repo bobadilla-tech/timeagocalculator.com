@@ -1,6 +1,6 @@
 # Developer Quick Start
 
-- Ruby 4.0.3 (`rbenv` or `asdf`)
+- Ruby 4.0.10 (`rbenv` or `asdf`)
 - PostgreSQL running locally
 - Redis running locally
 - Bundler (`gem install bundler`)
